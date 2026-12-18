@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>David Alonso Quiroz Rochell — IT Infrastructure &amp; AI Engineer</title>
+<meta name="description" content="Portfolio of David Alonso Quiroz Rochell: IT infrastructure engineer specializing in virtualization, automation, observability, and on-premises AI infrastructure.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <nav class="nav container" aria-label="Main navigation">
+    <a class="nav-brand" href="#top">
+      <span class="led led-green" aria-hidden="true"></span>
+      <span class="nav-brand-text">roboacta<span class="nav-brand-dim">@gmail.com</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ============ HERO / STATUS BOARD ============ -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-intro">
+        <p class="mono eyebrow">
+          <span class="led led-green" aria-hidden="true"></span>
+          Querétaro, Mexico&nbsp;·&nbsp;<span id="localClock">--:--:--</span> CST
+        </p>
+        <h1>David Alonso<br>Quiroz Rochell</h1>
+        <p class="hero-role">IT Infrastructure Engineer — enterprise virtualization, automation &amp; observability, now building <strong>on-premises AI infrastructure</strong>.</p>
+        <p class="hero-lede">8+ years designing infrastructure that runs itself: hyperconverged platforms, proactive monitoring, self-healing workflows — and, since 2026, local LLM platforms that train and serve AI agents with sensitive data kept on-premises.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View projects</a>
+          <a class="btn btn-ghost" href="files/CV_David_Alonso_Quiroz_Rochell.pdf" download>Download CV</a>
+        </div>
+      </div>
+
+      <aside class="board" aria-label="Infrastructure status board">
+        <div class="board-head">
+          <span class="mono board-title">ops.board</span>
+          <span class="mono board-meta" id="boardMeta">booting…</span>
+        </div>
+        <ul class="board-rows">
+          <li class="board-row" data-signal="local-ai">
+            <div class="board-row-top">
+              <span class="led led-green" aria-hidden="true"></span>
+              <span class="board-name">Local AI platform</span>
+              <span class="board-status mono">operational</span>
+            </div>
+            <p class="board-desc">GPU compute · Docker LLM serving · agent runtimes</p>
+            <canvas class="spark" width="260" height="34" aria-hidden="true"></canvas>
+          </li>
+          <li class="board-row" data-signal="hci">
+            <div class="board-row-top">
+              <span class="led led-green" aria-hidden="true"></span>
+              <span class="board-name">Hyperconverged infra</span>
+              <span class="board-status mono">operational</span>
+            </div>
+            <p class="board-desc">Nutanix HCI · VMware vSphere · Proxmox · digital twins</p>
+            <canvas class="spark" width="260" height="34" aria-hidden="true"></canvas>
+          </li>
+          <li class="board-row" data-signal="monitor">
+            <div class="board-row-top">
+              <span class="led led-green" aria-hidden="true"></span>
+              <span class="board-name">Monitoring &amp; self-healing</span>
+              <span class="board-status mono">operational</span>
+            </div>
+            <p class="board-desc">Zabbix → n8n → AI-driven remediation · Grafana · Graylog</p>
+            <canvas class="spark" width="260" height="34" aria-hidden="true"></canvas>
+          </li>
+          <li class="board-row" data-signal="iot">
+            <div class="board-row-top">
+              <span class="led led-amber" aria-hidden="true"></span>
+              <span class="board-name">IoT data pipelines</span>
+              <span class="board-status mono">idle</span>
+            </div>
+            <p class="board-desc">OPC UA · MQTT · SINUMERIK CNC telemetry → analytics</p>
+            <canvas class="spark" width="260" height="34" aria-hidden="true"></canvas>
+          </li>
+        </ul>
+        <div class="board-foot mono" id="boardLog">$ all systems nominal</div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="container">
+      <p class="section-tag mono reveal">01 · About</p>
+      <h2 class="reveal">Engineer first. Automator by default.</h2>
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p>I specialize in enterprise virtualization, automation, and observability — deep expertise in Nutanix, VMware, Proxmox, Veeam, Docker, AWS, and Zabbix, with a strong focus on automation using n8n and AI-driven tools.</p>
+          <p>Proven track record designing Lenovo data center architectures, implementing proactive monitoring and self-healing workflows, and delivering scalable, resilient IT solutions.</p>
+          <p>I also design and deploy IoT gateways for industrial environments — integrating OPC UA and MQTT to collect, process, and transmit real-time machine telemetry from CNC machines and other industrial devices for monitoring, analytics, and operational optimization.</p>
+        </div>
+        <dl class="stats reveal">
+          <div class="stat">
+            <dt>Years in infrastructure</dt>
+            <dd><span class="stat-num" data-count="11">0</span>+</dd>
+          </div>
+          <div class="stat">
+            <dt>Devices monitored at scale</dt>
+            <dd><span class="stat-num" data-count="1000">0</span>+</dd>
+          </div>
+          <div class="stat">
+            <dt>Certifications</dt>
+            <dd><span class="stat-num" data-count="11">0</span></dd>
+          </div>
+          <div class="stat">
+            <dt>AI agents shipped to production</dt>
+            <dd><span class="stat-num" data-count="5">0</span>+</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <p class="section-tag mono reveal">02 · Skills</p>
+      <h2 class="reveal">Core stack</h2>
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <h3>Infrastructure &amp; Virtualization</h3>
+          <ul class="chips">
+            <li>VMware vSphere</li><li>Proxmox</li><li>Hyper-V</li><li>Nutanix</li><li>Veeam</li>
+          </ul>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Networking</h3>
+          <ul class="chips">
+            <li>VLANs</li><li>Firewalls</li><li>Routers</li><li>P2P</li><li>Cloudflare Zero Trust</li><li>VPN</li>
+          </ul>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Automation &amp; Scripting</h3>
+          <ul class="chips">
+            <li>Bash</li><li>Python</li><li>n8n</li>
+          </ul>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Monitoring &amp; Observability</h3>
+          <ul class="chips">
+            <li>Zabbix</li><li>Grafana</li><li>Graylog</li>
+          </ul>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Containers &amp; AI</h3>
+          <ul class="chips">
+            <li>Docker</li><li>AI agents</li><li>AI workflows</li><li>MCP gateway servers</li>
+          </ul>
+        </article>
+        <article class="skill-card reveal">
+          <h3>AI Tooling &amp; Cloud</h3>
+          <ul class="chips">
+            <li>Codex</li><li>Claude Code</li><li>OpenCode</li><li>OpenClaw</li><li>AWS</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="section" id="experience">
+    <div class="container">
+      <p class="section-tag mono reveal">03 · Experience</p>
+      <h2 class="reveal">Where I've built things</h2>
+
+      <ol class="timeline">
+        <li class="tl-item reveal">
+          <div class="tl-when mono">Jan 2026 — Present<span>AI Infrastructure Consultant · PWS · Mexico &amp; US</span></div>
+          <div class="tl-body">
+            <h3>AI Infrastructure Consultant <span class="tl-org">— PWS</span></h3>
+            <ul>
+              <li>Designed and implemented the on-premises hardware and local AI infrastructure — compute, GPU, and networking — enabling the company to train and serve local models in-house and keep sensitive data on-premises.</li>
+              <li>Built a complete local AI solution as a Docker-based stack: containerized model serving, inference, and agent runtimes delivered as a turnkey platform for internal AI adoption.</li>
+              <li>Trained and fine-tuned local LLMs to power AI agents that improve internal business processes, with local inference serving agent workloads end to end.</li>
+              <li>Enabled engineering teams to build new agents with AI coding tools (OpenCode, Claude Code, Codex) working directly against the local platform.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="tl-item reveal">
+          <div class="tl-when mono">Sep 2021 — Jan 2026<span>IT Consultant / Engineer · TD SYNNEX · Remote, Mexico</span></div>
+          <div class="tl-body">
+            <h3>IT Consultant / Engineer <span class="tl-org">— TD SYNNEX</span></h3>
+            <ul>
+              <li>Designed and implemented Lenovo server and storage solutions for enterprise customers, including sizing and architecture design of compute, storage, and networking components.</li>
+              <li>Engineered end-to-end Extreme Networks solutions — switching and network architectures for data center and campus environments.</li>
+              <li>Implemented Nutanix hyperconverged platforms, migrating customers from three-tier architectures to scalable, software-defined solutions.</li>
+              <li>Designed and deployed Zabbix monitoring for Windows and Linux, with custom templates (triggers, macros, discovery rules) and proxies spanning multiple global locations.</li>
+              <li>Integrated Zabbix with n8n automation for proactive alerting and self-healing actions, reducing downtime and MTTR.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="tl-item reveal">
+          <div class="tl-when mono">Jan 2019 — Mar 2021<span>IT Systems &amp; Network Engineer · CPI Luxembourg · Querétaro &amp; Luxembourg</span></div>
+          <div class="tl-body">
+            <h3>IT Systems &amp; Network Engineer <span class="tl-org">— CPI Luxembourg</span></h3>
+            <ul>
+              <li>Developed hardware and software solutions for interoperability across industrial and IoT protocols: MQTT, CoAP, TCP/IP, JSON, and XML.</li>
+              <li>Designed and built CPI-DAP, a data acquisition platform for Industry 4.0 use cases.</li>
+              <li>Led the Data Monitoring Project as technical lead — solution design, implementation, and customer-facing demonstrations.</li>
+              <li>Delivered proofs of concept to major industrial customers including Safran, Bombardier, and Siemens.</li>
+              <li>Completed Condition Monitoring training in Luxembourg and applied it to a data acquisition program deployed across European customer environments.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="tl-item reveal">
+          <div class="tl-when mono">May 2014 — Dec 2018<span>Robotics &amp; Autonomous Systems Engineer · Unmanned Systems · Guadalajara, Mexico</span></div>
+          <div class="tl-body">
+            <h3>Robotics &amp; Autonomous Systems Engineer <span class="tl-org">— Unmanned Systems</span></h3>
+            <ul>
+              <li>Conducted R&amp;D of robotic technologies, including unmanned aerial (UAV) and ground vehicles (UGV).</li>
+              <li>Designed and deployed end-to-end IT and communications infrastructure supporting robotic platforms.</li>
+              <li>Implemented 4G/LTE connectivity for remote control, telemetry, and data transmission.</li>
+              <li>Integrated the MAVLink protocol for real-time command, control, and telemetry with ground control systems.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <p class="section-tag mono reveal">04 · Projects</p>
+      <h2 class="reveal">Key projects, newest first</h2>
+      <div class="projects-grid">
+        <article class="project-card project-card-featured reveal">
+          <div class="feat-grid">
+            <figure class="project-shot">
+              <img src="img/nutanix-agent.jpg" alt="Nutanix cluster management agent in action: a VM inventory queried in plain language beside a console showing cluster VMs, power states, vCPU, memory, IPs and hypervisor" loading="lazy">
+              <figcaption class="mono">plain-language query in · cluster operations out</figcaption>
+            </figure>
+            <div class="feat-copy">
+              <span class="project-year mono">2026 · Featured</span>
+              <h3>Nutanix cluster management agent</h3>
+              <p>An AI agent that manages a Nutanix cluster end to end: ask <em>"how many VMs do we have and specs of each"</em> and it queries the live cluster, returning name, power state, vCPU, memory, IP address and hypervisor for every VM — then scopes a follow-up request (a new VM from template) and asks for confirmation before touching anything.</p>
+              <p>It reads real cluster state through the Prism Central API instead of guessing: the agent runs on my local AI platform, and cluster actions stay gated behind human confirmation — infrastructure automation with the safety rails on.</p>
+              <ul class="chips chips-sm"><li>Nutanix Prism Central</li><li>AI agent</li><li>REST API</li><li>Human-in-the-loop</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <span class="project-year mono">2026</span>
+          <h3>On-premises AI platform for PWS</h3>
+          <p>Complete local AI platform: Docker-based stack for LLM training, inference, and agent runtimes powering internal AI agents — data stays on-premises.</p>
+          <ul class="chips chips-sm"><li>Docker</li><li>Local LLMs</li><li>AI agents</li></ul>
+        </article>
+        <article class="project-card reveal">
+          <span class="project-year mono">2025</span>
+          <h3>Digital twin validation environments</h3>
+          <p>Digital twin environments built on Nutanix, VMware, KVM, and EVE-NG to validate infrastructure changes before production deployment.</p>
+          <ul class="chips chips-sm"><li>Nutanix</li><li>VMware</li><li>EVE-NG</li></ul>
+        </article>
+        <article class="project-card reveal">
+          <span class="project-year mono">2024</span>
+          <h3>Self-healing monitoring with AI agents</h3>
+          <p>Integrated Zabbix with AI agents for self-healing via webhooks and AI-driven remediation workflows.</p>
+          <ul class="chips chips-sm"><li>Zabbix</li><li>Webhooks</li><li>AI remediation</li></ul>
+        </article>
+        <article class="project-card reveal">
+          <span class="project-year mono">2022</span>
+          <h3>Global monitoring for a US enterprise</h3>
+          <p>Full-scale IT monitoring solution for a large U.S.-based enterprise with multiple global sites, using Zabbix as the primary platform.</p>
+          <ul class="chips chips-sm"><li>Zabbix</li><li>Multi-site</li><li>Enterprise</li></ul>
+        </article>
+        <article class="project-card reveal">
+          <span class="project-year mono">2021</span>
+          <h3>AWS real-time WebSocket platform</h3>
+          <p>Real-time bidirectional communication platform on AWS: 800+ connected clients, ~1,000 requests per day.</p>
+          <ul class="chips chips-sm"><li>AWS</li><li>WebSocket</li><li>Real-time</li></ul>
+        </article>
+        <article class="project-card reveal">
+          <span class="project-year mono">2021</span>
+          <h3>Centralized log aggregation</h3>
+          <p>Graylog server aggregating logs from multiple systems and endpoints, providing centralized visibility for cybersecurity monitoring.</p>
+          <ul class="chips chips-sm"><li>Graylog</li><li>Security</li><li>Log ops</li></ul>
+        </article>
+        <article class="project-card reveal">
+          <span class="project-year mono">2020</span>
+          <h3>1,000+ devices under central management</h3>
+          <p>Deployed and centrally managed more than 1,000 network devices across the United States and Europe.</p>
+          <ul class="chips chips-sm"><li>Networking</li><li>Scale</li><li>US &amp; EU</li></ul>
+        </article>
+        <article class="project-card reveal">
+          <span class="project-year mono">2019</span>
+          <h3>CNC telemetry pipeline for Safran</h3>
+          <p>Real-time data extraction pipeline from a SINUMERIK 840D CNC machine with Grafana dashboards for the Safran Group (France).</p>
+          <ul class="chips chips-sm"><li>Industry 4.0</li><li>OPC UA</li><li>Grafana</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CERTIFICATIONS & EDUCATION ============ -->
+  <section class="section" id="certifications">
+    <div class="container">
+      <p class="section-tag mono reveal">05 · Certifications &amp; Education</p>
+      <h2 class="reveal">Credentials</h2>
+      <div class="certs-grid">
+        <ul class="cert-list reveal">
+          <li><span class="mono cert-year">2026</span> Anthropic — Claude Code: AI Agents and Skills</li>
+          <li><span class="mono cert-year">2025</span> Lenovo Data Center &amp; Storage Sales Certifications (LENU-122C / LENU-123C)</li>
+          <li><span class="mono cert-year">2024</span> Oracle Cloud Infrastructure Architect Associate</li>
+          <li><span class="mono cert-year">2024</span> Extreme Networks Professional in Solutions Design &amp; Selling</li>
+          <li><span class="mono cert-year">2023</span> Nutanix Certified Systems Engineer (NCSE Core) &amp; Certified Associate (NCA 6.x)</li>
+          <li><span class="mono cert-year">2021</span> PTC ThingWorx (4 certs): edge connectivity, IoT/AR development, Composer, Industry 4.0 acquisition</li>
+          <li><span class="mono cert-year">2021</span> PTC Vuforia: Augmented reality for IoT data representation</li>
+          <li><span class="mono cert-year">2021</span> Kepware: Industrial protocol gateway for data acquisition</li>
+          <li><span class="mono cert-year">2021</span> Google IT Support Professional Certificate</li>
+          <li><span class="mono cert-year">2020</span> Cisco: IoT Networking</li>
+          <li><span class="mono cert-year">2006</span> Industrial Control Systems (SEP)</li>
+        </ul>
+        <aside class="edu-card reveal">
+          <h3>Education</h3>
+          <p class="edu-degree">B.Sc. in Mechatronics Engineering</p>
+          <p class="edu-school">Instituto Tecnológico y de Estudios Superiores de Monterrey (ITESM), Mexico</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section-contact" id="contact">
+    <div class="container contact-inner reveal">
+      <p class="section-tag mono">06 · Contact</p>
+      <h2>Let's talk infrastructure.</h2>
+      <p class="contact-lede">Open to roles and consulting in infrastructure engineering, automation, and on-premises AI. Fastest reply is by email.</p>
+      <div class="contact-links">
+        <a class="contact-link" href="mailto:roboacta@gmail.com"><span class="mono">email</span> roboacta@gmail.com</a>
+        <a class="contact-link" href="tel:+525510699476"><span class="mono">phone</span> +52 55 1069 9476</a>
+        <a class="contact-link" href="https://linkedin.com/in/davidaqr" target="_blank" rel="noopener"><span class="mono">linkedin</span> /in/davidaqr</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner mono">
+    <span>© 2026 David Alonso Quiroz Rochell</span>
+    <span class="footer-dim">querétaro · mx — built with plain html, css &amp; js</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
